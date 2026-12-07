@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="MC SNIPER - Rare Minecraft Java Edition Username Finder">
+  <rect width="1200" height="260" rx="10" fill="#000000" />
+  <rect x="1" y="1" width="1198" height="258" rx="9" fill="none" stroke="#2b2b2b" stroke-width="2" />
+  <rect x="1" y="1" width="1198" height="4" rx="2" fill="#ef4444" />
+
+  <g font-family="Consolas, 'Courier New', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="25" font-weight="700" text-anchor="middle" style="white-space: pre;">
+    <text x="600" y="76"><tspan fill="#ef4444">&#160;__&#160;&#160;__&#160;&#160;____&#160;</tspan><tspan fill="#ffffff">&#160;&#160;&#160;____&#160;&#160;_&#160;&#160;&#160;_&#160;___&#160;____&#160;&#160;_____&#160;____&#160;&#160;</tspan></text>
+    <text x="600" y="103"><tspan fill="#ef4444">|&#160;&#160;\/&#160;&#160;|/&#160;___|</tspan><tspan fill="#ffffff">&#160;&#160;/&#160;___||&#160;\&#160;|&#160;|_&#160;_|&#160;&#160;_&#160;\|&#160;____|&#160;&#160;_&#160;\&#160;</tspan></text>
+    <text x="600" y="130"><tspan fill="#ef4444">|&#160;|\/|&#160;|&#160;|&#160;&#160;&#160;&#160;</tspan><tspan fill="#ffffff">&#160;&#160;\___&#160;\|&#160;&#160;\|&#160;||&#160;||&#160;|_)&#160;|&#160;&#160;_|&#160;|&#160;|_)&#160;|</tspan></text>
+    <text x="600" y="157"><tspan fill="#ef4444">|&#160;|&#160;&#160;|&#160;|&#160;|___&#160;</tspan><tspan fill="#ffffff">&#160;&#160;&#160;___)&#160;|&#160;|\&#160;&#160;||&#160;||&#160;&#160;__/|&#160;|___|&#160;&#160;_&#160;&lt;&#160;</tspan></text>
+    <text x="600" y="184"><tspan fill="#ef4444">|_|&#160;&#160;|_|\____|</tspan><tspan fill="#ffffff">&#160;&#160;|____/|_|&#160;\_|___|_|&#160;&#160;&#160;|_____|_|&#160;\_\</tspan></text>
+  </g>
+
+  <line x1="210" y1="206" x2="990" y2="206" stroke="#2b2b2b" stroke-width="1" />
+
+  <text x="600" y="232" text-anchor="middle" font-family="Consolas, 'Courier New', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="14" font-weight="600" letter-spacing="3.5" fill="#ffffff">
+    RARE MINECRAFT JAVA EDITION USERNAME FINDER <tspan fill="#ef4444">//</tspan> WINDOWS CLI
+  </text>
+</svg>

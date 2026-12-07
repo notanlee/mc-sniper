@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <title>MC SNIPER</title>
+  <meta name="description" content="MC SNIPER is a fast Minecraft Java Edition username finder with 4-char, semi-4char, semi-3char, and 3-char modes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <main class="main-stack">
+      <header class="ascii-header">
+<pre class="ascii-logo" aria-label="MC SNIPER"><span class="accent"> __  __  ____</span>    ____  _   _ ___ ____  _____ ____  
+<span class="accent">|  \/  |/ ___|</span>  / ___|| \ | |_ _|  _ \| ____|  _ \ 
+<span class="accent">| |\/| | |   </span>   \___ \|  \| || || |_) |  _| | |_) |
+<span class="accent">| |  | | |___</span>    ___) | |\  || ||  __/| |___|  _ &lt; 
+<span class="accent">|_|  |_|\____|</span>  |____/|_| \_|___|_|   |_____|_| \_\</pre>
+      </header>
+
+      <section class="section" aria-labelledby="tool-heading">
+        <h1 id="tool-heading" class="intro-title">Rare Minecraft Java username finder.</h1>
+        <p class="intro-copy">
+          <strong>MC SNIPER</strong> searches for available 4-char, semi-4char, semi-3char, and 3-char Minecraft Java Edition usernames with a live split-pane terminal view, automatic saving, proxy support, and Discord notifications.
+        </p>
+        <p class="intro-copy">
+          A <strong>license key</strong> is required to use MC SNIPER. View <a href="https://github.com/notanlee/mc-sniper#pricing" target="_blank" rel="noopener noreferrer">pricing</a> or <a href="#contact-heading">contact @notanlee</a> to purchase.
+        </p>
+      </section>
+
+      <section class="section" aria-label="Screenshots">
+        <div class="showcase">
+          <div class="showcase-bar">
+            <div class="showcase-tabs" role="tablist" aria-label="App screenshots">
+              <button
+                type="button"
+                class="tab-btn"
+                id="tab-control"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-control"
+              >Control Center</button>
+              <button
+                type="button"
+                class="tab-btn"
+                id="tab-split"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-split"
+              >Live Search</button>
+            </div>
+          </div>
+          <div class="showcase-frame">
+            <div class="showcase-panel" id="panel-control" role="tabpanel" aria-labelledby="tab-control">
+              <img src="assets/control-center.svg" alt="MC SNIPER Control Center terminal screen" width="1238" height="782" loading="eager" />
+            </div>
+            <div class="showcase-panel" id="panel-split" role="tabpanel" aria-labelledby="tab-split" hidden>
+              <img src="assets/split-pane.svg" alt="MC SNIPER live split-pane terminal search screen" width="1238" height="782" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="releases-heading">
+        <span id="releases-heading" class="section-label">Releases</span>
+        <a
+          href="https://github.com/notanlee/mc-sniper/releases/latest"
+          class="release-card"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="release-title">Download v1.0.1</span>
+          <span class="release-arrow" aria-hidden="true">Releases &rarr;</span>
+        </a>
+      </section>
+
+      <section class="section" aria-labelledby="contact-heading">
+        <span id="contact-heading" class="section-label">Contact</span>
+        <div class="contact-list">
+          <a
+            href="https://www.tiktok.com/@notanlee1"
+            class="contact-row"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-channel">TikTok</span>
+            <span class="contact-value">@notanlee1</span>
+          </a>
+          <a
+            href="https://github.com/notanlee"
+            class="contact-row"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-channel">GitHub</span>
+            <span class="contact-value">@notanlee</span>
+          </a>
+          <button
+            type="button"
+            class="contact-row"
+            id="copy-discord"
+            data-copy="notanlee"
+            aria-label="Copy Discord username notanlee"
+          >
+            <span class="contact-channel">Discord</span>
+            <span class="contact-value">notanlee<span class="contact-action" id="discord-status"></span></span>
+          </button>
+          <a href="mailto:realanlee1@gmail.com" class="contact-row">
+            <span class="contact-channel">Email</span>
+            <span class="contact-value">realanlee1@gmail.com</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="tos.html">tos</a>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <a href="privacy.html">privacy</a>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://github.com/notanlee/mc-sniper" target="_blank" rel="noopener noreferrer">repo</a>
+      </nav>
+      <span class="footer-copy">&copy; 2026 @notanlee</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.tab-btn');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            var panel = document.getElementById(t.getAttribute('aria-controls'));
+            if (panel) panel.hidden = !active;
+          });
+        });
+      });
+
+      var copyBtn = document.getElementById('copy-discord');
+      var statusEl = document.getElementById('discord-status');
+      if (copyBtn && statusEl) {
+        copyBtn.addEventListener('click', function () {
+          var text = copyBtn.getAttribute('data-copy');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              statusEl.textContent = 'copied';
+              setTimeout(function () { statusEl.textContent = ''; }, 1600);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
