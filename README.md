@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="MC SNIPER" width="100%" /></p>
 
 <p align="center">
-  <a href="https://github.com/notanlee/mc-sniper/releases/latest"><img src="https://img.shields.io/badge/Release-v1.1.0-ef4444?style=for-the-badge&labelColor=000000" alt="Release v1.1.0" /></a>
+  <a href="https://github.com/notanlee/mc-sniper/releases/latest"><img src="https://img.shields.io/badge/Release-v1.2.0-ef4444?style=for-the-badge&labelColor=000000" alt="Release v1.2.0" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows-ffffff?style=for-the-badge&labelColor=000000" alt="Platform Windows" />
   <a href="https://notanlee.github.io/mc-sniper/"><img src="https://img.shields.io/badge/Website-Live-ef4444?style=for-the-badge&labelColor=000000" alt="Website" /></a>
   <a href="#pricing"><img src="https://img.shields.io/badge/License-Key_Required-dc2626?style=for-the-badge&labelColor=000000" alt="License Key Required" /></a>
@@ -16,7 +16,7 @@
 
 ## Preview
 
-### UI Screenshots (Current Release `v1.1.0`)
+### UI Screenshots (Current Release `v1.2.0`)
 
 #### Control Center
 <p align="center"><img src="docs/assets/control-center.svg" alt="MC SNIPER Control Center" width="100%" /></p>
@@ -36,7 +36,7 @@
 ### Prototype Video Demo
 
 > [!NOTE]
-> The video below shows the **first (prototype) version** of MC SNIPER so you can see how the workflow and search behavior work in practice. The current release (`v1.1.0`) uses the updated UI shown in the screenshots above.
+> The video below shows the **first (prototype) version** of MC SNIPER so you can see how the workflow and search behavior work in practice. The current release (`v1.2.0`) uses the updated UI shown in the screenshots above.
 
 <p align="center"><a href="https://notanlee.github.io/mc-sniper/assets/prototype-demo.mp4"><img src="docs/assets/prototype-demo.gif" alt="MC SNIPER Prototype Demo" width="100%" /></a></p>
 
@@ -56,12 +56,12 @@
 
 Download the latest Windows release from GitHub:
 
-- [Latest Release (`v1.1.0`)](https://github.com/notanlee/mc-sniper/releases/latest)
+- [Latest Release (`v1.2.0`)](https://github.com/notanlee/mc-sniper/releases/latest)
 
 ## Pricing
 
 > [!IMPORTANT]
-> A **license key** is required to use MC SNIPER. Live pricing for tool licenses and direct usernames is maintained in our official Discord server — join the **[MC SNIPER Discord Server](https://discord.gg/jQ4r6K5K)** or contact **@notanlee** (see [Contact](#contact) below) for current rates.
+> A **license key** is required to use MC SNIPER. Live pricing for tool licenses and direct usernames is maintained in our official Discord server — join the **[MC SNIPER Discord Server](https://discord.gg/RrvxR7kngx)** or contact **@notanlee** (see [Contact](#contact) below) for current rates.
 
 ### Payment Methods
 
@@ -72,7 +72,7 @@ Download the latest Windows release from GitHub:
 > **How to pay internationally with LocalPay:**
 > 1. Download **LocalPay** from the Apple App Store or Google Play Store and create your wallet.
 > 2. Top up your wallet balance inside the app (e.g., with stablecoins such as USDT/USDC on Solana or another supported funding option).
-> 3. Join the **[MC SNIPER Discord Server](https://discord.gg/jQ4r6K5K)** or contact **@notanlee** (Discord `notanlee`, TikTok `@notanlee1`, or Email `realanlee1@gmail.com`) with the plan or username tier you want to receive the VietQR payment code.
+> 3. Join the **[MC SNIPER Discord Server](https://discord.gg/RrvxR7kngx)** or contact **@notanlee** (Discord `notanlee`, TikTok `@notanlee1`, or Email `realanlee1@gmail.com`) with the plan or username tier you want to receive the VietQR payment code.
 > 4. Open LocalPay and scan the VietQR code — the app automatically converts your balance and settles the payment in VND.
 > 5. Send your payment confirmation to receive your license key or username.
 
@@ -85,7 +85,7 @@ Download the latest Windows release from GitHub:
 
 - **TikTok:** [@notanlee1](https://www.tiktok.com/@notanlee1)
 - **GitHub:** [@notanlee](https://github.com/notanlee)
-- **Discord Server:** [discord.gg/jQ4r6K5K](https://discord.gg/jQ4r6K5K)
+- **Discord Server:** [discord.gg/RrvxR7kngx](https://discord.gg/RrvxR7kngx)
 - **Discord:** `notanlee`
 - **Email:** `realanlee1@gmail.com`
 
